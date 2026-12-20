@@ -1,0 +1,6 @@
+id=op13_genshin_ofrc
+name=一加 13 国际版原神 120 帧插帧与 3D 超分恢复
+version=v2.0
+versionCode=20
+author=Gemini, null
+description=为一加 13 国际版 OxygenOS 16 恢复《原神》120 帧插帧与 3D 超分功能。安装时动态修补当前系统配置，采用单文件挂载，支持国服、国际服、B 服与小米服，附带开机自动清理旧缓存与管理器一键自检。
